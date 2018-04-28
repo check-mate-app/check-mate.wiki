@@ -1,1 +1,0 @@
-A list of all database tables and their fields.
