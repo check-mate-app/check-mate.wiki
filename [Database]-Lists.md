@@ -26,14 +26,3 @@
 |2| 24|4|
 
 item_id and list_id refer to the id column in items and lists tables
-
-### table-name: users
-
-| id | name | password| email|
-|---|---|---|---|
-|INTEGER|TEXT|TEXT|TEXT|
-|0| Killua|foo|email@mail.com|
-|1| Vigonotion|bar|tom@mail.com|
-|2|Omnickron|oof|em@ail.com|
-
-
